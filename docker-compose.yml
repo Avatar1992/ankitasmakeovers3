@@ -1,0 +1,44 @@
+version: '3.9'
+
+services:
+  web:
+    build: .
+    container_name: ankita_web
+    restart: always
+    ports:
+      - "5000:5000"
+    environment:
+      # MySQL service inside compose
+      - DB_HOST=db
+      - DB_USER=ankita_user
+      - DB_PASSWORD=ankita_pass
+      - DB_NAME=ankitasmakeovers
+
+      # Admin seed credentials (set these to secure values)
+      - ADMIN_USER=admin
+      - ADMIN_PASSWORD=admin123
+
+      # SMTP config for email notifications (replace with real credentials)
+      - SMTP_HOST=smtp.example.com
+      - SMTP_PORT=587
+      - SMTP_USER=you@example.com
+      - SMTP_PASSWORD=your_smtp_password
+      - SMTP_FROM=you@example.com
+    depends_on:
+      - db
+
+  db:
+    image: mysql:8.0
+    container_name: ankita_db
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpass
+      MYSQL_DATABASE: ankitasmakeovers
+      MYSQL_USER: ankita_user
+      MYSQL_PASSWORD: ankita_pass
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+volumes:
+  mysql_data:
+

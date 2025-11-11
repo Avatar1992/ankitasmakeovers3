@@ -1,0 +1,7 @@
+Flask>=2.0
+mysql-connector-python>=8.0
+reportlab>=3.6
+gunicorn
+werkzeug>=2.0
+pywhatkit>=5.4
+

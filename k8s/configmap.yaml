@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: ankita-config
+data:
+  SITE_NAME: "Ankita's Makeovers"
+

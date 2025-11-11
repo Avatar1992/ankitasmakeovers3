@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ankita’s Makeovers | Beauty Redefined</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        background-color: #fffafc;
+        color: #333;
+        scroll-behavior: smooth;
+      }
+
+      /* --- Navbar --- */
+      .navbar {
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      }
+
+      .navbar-brand {
+        font-weight: 700;
+        color: #d63384 !important;
+      }
+
+      .nav-link {
+        color: #333 !important;
+        font-weight: 500;
+      }
+
+      .nav-link:hover {
+        color: #d63384 !important;
+      }
+
+      <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-danger" href="/">Ankita’s Makeovers</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item">
+          <a class="nav-link text-danger fw-bold" href="/admin" target="_blank">
+            <i class="fa-solid fa-user-shield"></i> Admin Panel
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+      /* --- Hero Section --- */
+
+.hero {
+  margin-top: 70px; /* prevents navbar overlap */
+  background: url('static/images/banner.jpg') center/cover no-repeat;
+  height: 65vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-align: center;
+  position: relative;
+}
+
+      .hero {
+        background: url('/static/images/banner.jpg') center/cover no-repeat;
+        height: 80vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        text-align: center;
+        position: relative;
+      }
+
+      .hero::after {
+        content: '';
+        position: absolute;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background: rgba(0,0,0,0.55);
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 1;
+        animation: fadeIn 2s ease;
+      }
+
+      .hero h1 {
+        font-size: 3.2rem;
+        font-weight: 700;
+      }
+
+      .hero p {
+        font-size: 1.2rem;
+        margin-top: 10px;
+      }
+
+      /* --- About --- */
+      .about {
+        padding: 80px 0;
+      }
+
+      .about img {
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+      }
+
+      /* --- Services --- */
+      .services {
+        background: #fff0f5;
+        padding: 80px 0;
+      }
+
+      .service-card {
+        background: #fff;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        padding: 30px;
+        transition: all 0.3s ease;
+      }
+
+      .service-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+      }
+
+      /* --- Gallery --- */
+      .gallery {
+        padding: 80px 0;
+      }
+
+      .gallery img {
+        border-radius: 12px;
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+        transition: transform 0.3s ease;
+      }
+
+      .gallery img:hover {
+        transform: scale(1.05);
+      }
+
+      /* --- Address / Contact Section --- */
+      .address {
+        background: linear-gradient(to right, #fff0f5, #ffe6f0);
+        padding: 70px 0;
+      }
+
+      .address .info-box {
+        background: #fff;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        padding: 25px;
+      }
+
+      .address h5 {
+        color: #d63384;
+        font-weight: 600;
+      }
+
+      /* --- WhatsApp Floating Button --- */
+      .whatsapp-float {
+        position: fixed;
+        width: 60px;
+        height: 60px;
+        bottom: 20px;
+        right: 20px;
+        background-color: #25d366;
+        color: white;
+        border-radius: 50%;
+        text-align: center;
+        font-size: 30px;
+        box-shadow: 2px 2px 3px #999;
+        z-index: 100;
+        transition: transform 0.3s;
+      }
+
+      .whatsapp-float:hover {
+        transform: scale(1.1);
+      }
+
+      .whatsapp-float i {
+        margin-top: 15px;
+      }
+
+      footer {
+        background: #111;
+        color: #fff;
+        padding: 20px;
+        text-align: center;
+      }
+
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      .fade-in {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: opacity 1s ease, transform 1s ease;
+      }
+
+      .fade-in.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#">Ankita’s Makeovers</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="#address">Address</a></li>
+            <li class="nav-item"><a class="nav-link btn btn-sm btn-outline-danger ms-2" href="/book">Book</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Unleash Your Inner Beauty with Ankita</h1>
+        <p>Bridal • Party • Editorial • Customized Looks • Nail Art • Hair care </p>
+        <a href="/book" class="btn btn-light btn-lg mt-3">Book Appointment</a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about container fade-in">
+      <div class="row align-items-center">
+        <div class="col-md-6 mb-4">
+          <img src="/static/images/about.jpg" class="img-fluid" alt="Ankita’s Makeovers">
+        </div>
+        <div class="col-md-6">
+          <h2>About Ankita’s Makeovers</h2>
+          <p>We transform your natural beauty into breathtaking artistry. Ankita is a certified professional makeup artist specializing in bridal, fashion, and party makeovers.</p>
+          <p>Every look is personalized — elegant, confident, and timeless. We use only high-end, skin-friendly products for the perfect finish.</p>
+          <a href="/book" class="btn btn-danger mt-3">Get Your Makeover</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services fade-in text-center">
+      <div class="container">
+        <h2 class="mb-5">Our Services</h2>
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <div class="service-card">
+              <i class="fa-solid fa-ring fa-3x text-danger mb-3"></i>
+              <h5>Bridal Makeovers</h5>
+              <p>Feel like royalty on your big day with flawless bridal artistry.</p>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="service-card">
+              <i class="fa-solid fa-face-grin-stars fa-3x text-danger mb-3"></i>
+              <h5>Nail Art & Hair Care</h5>
+              <p>Stunning transformations for parties, functions, or night-outs.</p>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="service-card">
+              <i class="fa-solid fa-camera-retro fa-3x text-danger mb-3"></i>
+              <h5>Pre bride package</h5>
+              <p>A pre-bride package including a combination of skincare, hair care, and full-body treatment</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="gallery container fade-in">
+      <h2 class="text-center mb-5">Our Gallery</h2>
+      <div class="row g-4">
+        <div class="col-md-4 col-sm-6"><img src="/static/images/bridal1.jpg" alt="Bridal Look"></div>
+        <div class="col-md-4 col-sm-6"><img src="/static/images/bridal2.jpg" alt="Bridal Look"></div>
+        <div class="col-md-4 col-sm-6"><img src="/static/images/party1.jpg" alt="Party Look"></div>
+        <div class="col-md-4 col-sm-6"><img src="/static/images/party2.jpg" alt="Party Look"></div>
+        <div class="col-md-4 col-sm-6"><img src="/static/images/shoot1.jpg" alt="Photoshoot Look"></div>
+        <div class="col-md-4 col-sm-6"><img src="/static/images/shoot2.jpg" alt="Photoshoot Look"></div>
+      </div>
+    </section>
+
+    <!-- Address Section -->
+    <section id="address" class="address fade-in">
+      <div class="container">
+        <h2 class="text-center mb-5">Visit Us</h2>
+        <div class="row justify-content-center align-items-center">
+          <div class="col-md-5 mb-3">
+            <div class="info-box text-center">
+              <h5><i class="fa-solid fa-location-dot"></i> Address</h5>
+              <p>Anupam mega city in front of smart bazar sanchi road Vidisha Madhya Pradesh 464001</p>
+              <h5><i class="fa-solid fa-phone"></i> Call Us</h5>
+              <p>+91 9993368603</p>
+              <h5><i class="fa-solid fa-envelope"></i> Email</h5>
+              <p>info@ankitasmakeovers.com</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+           <iframe 
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d739.5251472438855!2d77.7918836!3d23.5216493!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397c0542f75a93b7%3A0xa9aa24480d766a9!2sAnkita&#39;s%20makeover!5e0!3m2!1sen!2sin!4v1730763679652!5m2!1sen!2sin" 
+  width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+</iframe>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+   <!-- Social Floating Buttons -->
+<style>
+  .social-float {
+    position: fixed;
+    bottom: 100px;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 100;
+  }
+  .social-float a {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+    transition: transform 0.3s;
+  }
+  .social-float a:hover {
+    transform: scale(1.1);
+  }
+  .social-float .instagram { background: linear-gradient(45deg, #feda75, #d62976, #962fbf, #4f5bd5); }
+  .social-float .facebook { background: #3b5998; }
+  .social-float .email { background: #dd4b39; }
+  .social-float .whatsapp { background: #25d366; }
+</style>
+
+<div class="social-float">
+  <a href="https://www.instagram.com/ankitasmakeovers" target="_blank" class="instagram" title="Follow on Instagram">
+    <i class="fab fa-instagram"></i>
+  </a>
+  <a href="https://www.facebook.com/ankitasmakeovers" target="_blank" class="facebook" title="Follow on Facebook">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+  <a href="mailto:info@ankitasmakeovers.com" class="email" title="Email Ankita">
+    <i class="fa-solid fa-envelope"></i>
+  </a>
+  <a href="https://wa.me/919876543210" target="_blank" class="whatsapp" title="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+
+<!-- Admin Access Section -->
+<section class="text-center py-5" style="background: linear-gradient(135deg, #ff4b8c, #d63384); color: white;">
+  <div class="container">
+    <h3 class="fw-bold mb-3">Admin Access</h3>
+    <p class="mb-4">Manage appointments, offers, and contacts directly from the admin panel.</p>
+    <a href="/admin" class="btn btn-light btn-lg px-4 py-2 fw-semibold shadow-sm">
+      <i class="bi bi-person-gear me-2"></i> Go to Admin Panel
+    </a>
+  </div>
+</section>
+
+    <footer>
+      <p>© 2025 Ankita’s Makeovers | Designed with 💖 by Avatar Patle</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      const faders = document.querySelectorAll('.fade-in');
+      const appearOptions = { threshold: 0.2 };
+      const appearOnScroll = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        });
+      }, appearOptions);
+
+      faders.forEach(fader => appearOnScroll.observe(fader));
+    </script>
+  </body>
+</html>
+

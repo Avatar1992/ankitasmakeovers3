@@ -1,0 +1,34 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ankita-web
+  labels:
+    app: ankita-web
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: ankita-web
+  template:
+    metadata:
+      labels:
+        app: ankita-web
+    spec:
+      containers:
+        - name: web
+          image: YOUR_DOCKERHUB_USERNAME/ankitasmakeovers:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 5000
+          env:
+            - name: DB_HOST
+              value: "db"   # for local minikube you may run a DB separately
+            - name: DB_USER
+              value: "ankita_user"
+            - name: DB_PASSWORD
+              value: "ankita_pass"
+            - name: DB_NAME
+              value: "ankitasmakeovers"
+            - name: FLASK_SECRET_KEY
+              value: "replace_in_prod"
+
