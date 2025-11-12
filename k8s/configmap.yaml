@@ -3,5 +3,11 @@ kind: ConfigMap
 metadata:
   name: ankita-config
 data:
-  SITE_NAME: "Ankita's Makeovers"
+  DB_HOST: "mysql"
+  DB_USER: "ankita_user"
+  DB_PASSWORD: "ankita_pass"
+  DB_NAME: "ankitasmakeovers"
+  ADMIN_USER: "admin"
+  ADMIN_PASSWORD: "admin123"
+  FLASK_SECRET_KEY: "supersecretkey"
 
